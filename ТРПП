@@ -1,0 +1,21 @@
+git init
+git remote add origin <my-web-app/new/main>
+my-web-app/
+├── index.html
+├── script.js
+└── style.css (опционально)
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Моё веб-приложение</title>
+</head>
+<body>
+    <h1>Привет, мир!</h1>
+    <script src="script.js"></script>
+</body>
+</html>
+
+console.log('Веб-приложение работает!');
+document.querySelector('h1').textContent = 'Привет от JavaScript!';
